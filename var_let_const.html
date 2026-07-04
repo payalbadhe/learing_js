@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        //var example
+        var fname = "Pranali";//Golabal Scope
+        var fname = "Piyush"; //re-Declare allowed
+        fname = "Tanaya"; //re-Assign Allowed
+        document.write(fname + "<br>");
+
+        //let example
+        let lname ="Pallavi";//block scope or function scope
+        //let lname = "Sanika";//re-declare not allowed
+        lname = "Badhe";//re-assign allowed
+        document.write(lname + "<br>");
+
+        //const example
+        const cname = "FCT";//block scope or function scope
+        //const cname = "TCS";//re-declare not allowed
+        cname = "TCS";//re-assign not allowed
+        document.write(cname + "<br>");
+    </script>
+</body>
+</html>
