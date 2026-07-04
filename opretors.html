@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        //arithmatic opretors+-*/%
+        var a = 10;
+        var b = 13;
+        var c = a + b;
+        c++;//24
+        c--;//23
+        c++;//24
+        c++;//25
+        c++;//26
+        c--;//25
+        document.write(c);
+    </script>
+    <script>
+        //assigment opretors ==,+=,-=,%=
+        var x = 10;
+        var y = 5;
+        //x = x +y;
+        x+=y;
+        document.write(x);
+    </script>
+    <script>
+    //comparsion oprators =,<,>,<=,==,===
+        var p = 76;
+        var q = 76;
+        if(p==q){
+             document.write("its true");
+        }
+        else{
+             document.write("its false");
+        }
+    </script>
+    <script>
+        //logical oprator - &&,||,!
+        var age = 17;
+        if(age>=18 && age <=100){
+             document.write("Elegible for vote");
+        }else{
+             document.write("not Elegible for vote");
+        }
+
+        var day = "Saturday";
+        if(day === "Saturday" || day ==="Sunday"){
+            document.write("weekend");
+        }else{
+            document.write("weekday");
+        }
+    </script>
+    <script>
+        var myage = 13;
+        let eligibility = (myage>=18) ? "eligible for vote" : "not eligible";
+        document.write(eligibility);
+    </script>
+</body>
+</html>
