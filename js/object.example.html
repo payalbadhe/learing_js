@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        var a = {
+            fname : 'Payal', //property:value
+            lname : 'Badhe',
+            email : 'payal@gmail.com',
+            players : ['Dhoni','Sachin','Virat'],//array
+            address : { //object whthin object
+                'city' : 'Junnar',
+                'cuntry' : 'India',
+            },
+            phone : 8788776321,
+            message : "Hello i am from junnar"
+        }
+        document.write("this is" + a.fname + "and my surname is-" + a.lname + "<br>");
+        document.write("Email id -" + a.email + "<br>");
+        document.write("my fav player name -"+a.players[1] + "<br>");
+        document.write("my city -" + a.address.city + "<br>");
+    </script>
+</body>
+</html>
